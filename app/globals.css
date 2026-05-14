@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #0A1628;
+  color: #E6F0F2;
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-syne), system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: #00B4A6;
+  color: #061020;
+}
+
+.mesh-blob {
+  position: absolute;
+  inset: -20%;
+  pointer-events: none;
+  filter: blur(80px);
+  opacity: 0.55;
+  will-change: transform;
+}
+
+.mesh-blob-a {
+  background: radial-gradient(circle at 30% 30%, rgba(0, 180, 166, 0.55) 0%, transparent 55%);
+}
+
+.mesh-blob-b {
+  background: radial-gradient(circle at 70% 60%, rgba(0, 122, 114, 0.5) 0%, transparent 55%);
+}
+
+.mesh-blob-c {
+  background: radial-gradient(circle at 50% 80%, rgba(0, 180, 166, 0.3) 0%, transparent 60%);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+.sticky-wrap {
+  transform: translateZ(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

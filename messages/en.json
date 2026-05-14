@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "services": "Services",
+    "cases": "Cases",
+    "about": "About",
+    "cta": "Book a call"
+  },
+  "hero": {
+    "titleBefore": "We turn complex processes into",
+    "titleAccent": "automatic",
+    "subtitle": "Automation, AI and data tailored for companies that need to scale without leaning on spreadsheets and rework.",
+    "ctaPrimary": "Book a call",
+    "ctaSecondary": "See our cases"
+  },
+  "logos": {
+    "heading": "More than 30 companies served since 2013"
+  },
+  "problem": {
+    "label": "The problem",
+    "items": [
+      {
+        "number": "01",
+        "title": "Your team loses hours to manual work",
+        "body": "Spreadsheets, copy-paste, rework. Every error costs time and money that should be going somewhere else."
+      },
+      {
+        "number": "02",
+        "title": "Your systems don't talk to each other",
+        "body": "Data locked in silos. Reports built by hand. Decisions made on outdated information."
+      },
+      {
+        "number": "03",
+        "title": "You know AI can help — but don't know where to start",
+        "body": "The market is full of promises. What's missing is a partner who understands your business and delivers real outcomes."
+      }
+    ]
+  },
+  "solution": {
+    "label": "The SSYS solution",
+    "headline": "An integrated automation and intelligence ecosystem",
+    "center": "SSYS",
+    "items": [
+      {
+        "key": "OCR",
+        "title": "Intelligent OCR",
+        "body": "Automatic data extraction from documents in any format, with human-in-the-loop where it matters."
+      },
+      {
+        "key": "RPA",
+        "title": "RPA",
+        "body": "Bots that run repetitive routines 24/7, integrating legacy systems without replacing them."
+      },
+      {
+        "key": "BPM",
+        "title": "BPM",
+        "body": "End-to-end process orchestration with visibility and governance at every step."
+      },
+      {
+        "key": "AI & ML",
+        "title": "AI & Machine Learning",
+        "body": "Tailored models trained on your data to classify, predict and recommend with precision."
+      },
+      {
+        "key": "BRMS",
+        "title": "BRMS",
+        "body": "Centralized, versioned business rules outside of code — ready to change when the business changes."
+      },
+      {
+        "key": "ECM",
+        "title": "ECM",
+        "body": "Enterprise content management with semantic search, version control and audit trails."
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "How we can work together",
+    "cards": [
+      {
+        "title": "Consulting",
+        "body": "Diagnostic, roadmap and architecture. We pinpoint where automation and AI create the most value in your context.",
+        "bullets": ["Process assessment", "Automation roadmap", "Solution architecture"]
+      },
+      {
+        "title": "Custom Projects",
+        "body": "Solutions built from scratch or on leading platforms, with end-to-end delivery and ongoing support.",
+        "bullets": ["Tailored development", "Legacy system integration", "Sustainment and evolution"]
+      },
+      {
+        "title": "Squad as a Service",
+        "body": "Cross-functional teams dedicated to your product, working in agile cadence with ownership of outcomes.",
+        "bullets": ["Full-stack engineering", "AI and data specialists", "Embedded management and PO"]
+      }
+    ]
+  },
+  "case": {
+    "badge": "Real Case — Sector: Vehicle Insurance Cooperative",
+    "titleBefore": "Complex process with multiple accounts.",
+    "titleAccent": "Fully automated.",
+    "metrics": [
+      "100% of the process automated",
+      "↓ Execution time reduced",
+      "0 human errors in the process"
+    ]
+  },
+  "tech": {
+    "label": "Technologies we master",
+    "items": [
+      "AWS",
+      "Azure",
+      "Custom GPTs",
+      "LangChain",
+      "Power BI",
+      "UiPath",
+      "Automation Anywhere",
+      "n8n",
+      "Oracle",
+      "SQL Server",
+      "Java",
+      ".NET"
+    ]
+  },
+  "cta": {
+    "title": "Ready to automate what's slowing your operation?",
+    "subtitle": "SSYS runs a no-cost diagnostic. You leave knowing exactly where AI can help.",
+    "button": "Book a free call"
+  },
+  "contact": {
+    "title": "Let's talk",
+    "address": "Belo Horizonte, MG — Brazil",
+    "email": "contato@ssys.com.br"
+  },
+  "footer": {
+    "tagline": "Automation, AI and data, tailored.",
+    "linksHeading": "Navigation",
+    "contactHeading": "Contact",
+    "copyright": "© 2025 SSYS. All rights reserved."
+  }
+}

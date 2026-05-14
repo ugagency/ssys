@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "services": "Serviços",
+    "cases": "Cases",
+    "about": "Sobre",
+    "cta": "Agendar conversa"
+  },
+  "hero": {
+    "titleBefore": "Transformamos processos complexos em operações",
+    "titleAccent": "automáticas",
+    "subtitle": "Automação, IA e dados sob medida para empresas que precisam crescer sem depender de planilha e retrabalho.",
+    "ctaPrimary": "Agendar uma conversa",
+    "ctaSecondary": "Ver cases"
+  },
+  "logos": {
+    "heading": "Mais de 30 empresas atendidas desde 2013"
+  },
+  "problem": {
+    "label": "O problema",
+    "items": [
+      {
+        "number": "01",
+        "title": "Seu time perde horas em processos manuais",
+        "body": "Planilhas, copy-paste, retrabalho. Cada erro custa tempo e dinheiro que poderiam ir para o que importa."
+      },
+      {
+        "number": "02",
+        "title": "Seus sistemas não conversam entre si",
+        "body": "Dados presos em silos. Relatórios feitos na mão. Decisões tomadas com informação atrasada."
+      },
+      {
+        "number": "03",
+        "title": "Você sabe que IA pode ajudar — mas não sabe por onde começar",
+        "body": "O mercado está cheio de promessas. Falta um parceiro que entenda seu negócio e entregue resultado real."
+      }
+    ]
+  },
+  "solution": {
+    "label": "A solução SSYS",
+    "headline": "Um ecossistema integrado de automação e inteligência",
+    "center": "SSYS",
+    "items": [
+      {
+        "key": "OCR",
+        "title": "OCR inteligente",
+        "body": "Extração automática de dados de documentos em qualquer formato, com validação humana onde importa."
+      },
+      {
+        "key": "RPA",
+        "title": "RPA",
+        "body": "Robôs que executam rotinas repetitivas 24/7, integrando sistemas legados sem precisar substituí-los."
+      },
+      {
+        "key": "BPM",
+        "title": "BPM",
+        "body": "Orquestração de processos ponta a ponta, com visibilidade e governança em cada etapa."
+      },
+      {
+        "key": "AI & ML",
+        "title": "IA & Machine Learning",
+        "body": "Modelos sob medida treinados nos seus dados para classificar, prever e recomendar com precisão."
+      },
+      {
+        "key": "BRMS",
+        "title": "BRMS",
+        "body": "Regras de negócio centralizadas e versionadas, fora do código, prontas para mudar quando o negócio muda."
+      },
+      {
+        "key": "ECM",
+        "title": "ECM",
+        "body": "Gestão de conteúdo corporativo com busca semântica, controle de versão e trilha de auditoria."
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "Como podemos trabalhar juntos",
+    "cards": [
+      {
+        "title": "Consultoria",
+        "body": "Diagnóstico, roadmap e arquitetura. Apontamos onde a automação e a IA geram mais valor no seu contexto.",
+        "bullets": ["Avaliação de processos", "Roadmap de automação", "Arquitetura de soluções"]
+      },
+      {
+        "title": "Projetos Personalizados",
+        "body": "Soluções construídas do zero ou sobre plataformas líderes, com entrega ponta a ponta e suporte contínuo.",
+        "bullets": ["Desenvolvimento sob medida", "Integração com sistemas legados", "Sustentação e evolução"]
+      },
+      {
+        "title": "Squad as a Service",
+        "body": "Times multidisciplinares dedicados ao seu produto, com ritmo ágil e responsabilidade por resultado.",
+        "bullets": ["Engenharia full-stack", "Especialistas em IA e dados", "Gestão e PO embarcados"]
+      }
+    ]
+  },
+  "case": {
+    "badge": "Case Real — Setor: Cooperativa de Seguro Veicular",
+    "titleBefore": "Processo complexo com múltiplas contas.",
+    "titleAccent": "Totalmente automatizado.",
+    "metrics": [
+      "100% do processo automatizado",
+      "↓ Tempo de execução reduzido",
+      "0 erros humanos no processo"
+    ]
+  },
+  "tech": {
+    "label": "Tecnologias que dominamos",
+    "items": [
+      "AWS",
+      "Azure",
+      "Custom GPTs",
+      "LangChain",
+      "Power BI",
+      "UiPath",
+      "Automation Anywhere",
+      "n8n",
+      "Oracle",
+      "SQL Server",
+      "Java",
+      ".NET"
+    ]
+  },
+  "cta": {
+    "title": "Pronto para automatizar o que trava sua operação?",
+    "subtitle": "A SSYS faz um diagnóstico sem custo. Você sai sabendo exatamente onde a IA pode ajudar.",
+    "button": "Agendar conversa gratuita"
+  },
+  "contact": {
+    "title": "Vamos conversar",
+    "address": "Belo Horizonte, MG — Brasil",
+    "email": "contato@ssys.com.br"
+  },
+  "footer": {
+    "tagline": "Automação, IA e dados sob medida.",
+    "linksHeading": "Navegação",
+    "contactHeading": "Contato",
+    "copyright": "© 2025 SSYS. Todos os direitos reservados."
+  }
+}
