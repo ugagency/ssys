@@ -15,7 +15,7 @@ export function Footer() {
           <p className="mt-4 text-white/60 max-w-sm">{t('footer.tagline')}</p>
           <div className="mt-6 flex gap-4 text-white/50">
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/company/sparks"
               aria-label="LinkedIn"
               className="hover:text-teal transition"
               rel="noopener noreferrer"
@@ -26,7 +26,7 @@ export function Footer() {
               </svg>
             </a>
             <a
-              href="https://www.instagram.com/"
+              href="https://www.instagram.com/ssys.oficial/"
               aria-label="Instagram"
               className="hover:text-teal transition"
               rel="noopener noreferrer"
