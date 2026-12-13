@@ -36,8 +36,8 @@ export async function generateMetadata({
   return {
     title:
       locale === 'pt'
-        ? 'SSYS — Automação, IA e dados sob medida'
-        : 'SSYS — Tailored automation, AI and data',
+        ? 'SSYS — Agentes de IA, automação e dados sob medida'
+        : 'SSYS — Tailored AI agents, automation and data',
     description: t('subtitle'),
   };
 }
