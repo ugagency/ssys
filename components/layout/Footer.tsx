@@ -6,6 +6,8 @@ export function Footer() {
   const locale = useLocale();
   const altLocale = locale === 'pt' ? 'en' : 'pt';
   const altHref = altLocale === 'en' ? '/en' : '/';
+  const homeHref = locale === 'pt' ? '/' : `/${locale}`;
+  const prefix = locale === 'pt' ? '' : `/${locale}`;
 
   return (
     <footer id="sobre" className="bg-darker border-t border-white/5">
@@ -43,22 +45,27 @@ export function Footer() {
           <h4 className="text-white font-medium mb-4">{t('footer.linksHeading')}</h4>
           <ul className="space-y-2 text-white/60 text-sm">
             <li>
-              <a href="#solucao" className="hover:text-teal transition">
+              <a href={`${homeHref}#solucao`} className="hover:text-teal transition">
                 {t('nav.services')}
               </a>
             </li>
             <li>
-              <a href="#cases" className="hover:text-teal transition">
+              <a href={`${prefix}/produtos`} className="hover:text-teal transition">
+                {t('nav.products')}
+              </a>
+            </li>
+            <li>
+              <a href={`${prefix}/cases`} className="hover:text-teal transition">
                 {t('nav.cases')}
               </a>
             </li>
             <li>
-              <a href="#sobre" className="hover:text-teal transition">
+              <a href={`${homeHref}#sobre`} className="hover:text-teal transition">
                 {t('nav.about')}
               </a>
             </li>
             <li>
-              <a href="#contato" className="hover:text-teal transition">
+              <a href={`${homeHref}#contato`} className="hover:text-teal transition">
                 {t('nav.cta')}
               </a>
             </li>

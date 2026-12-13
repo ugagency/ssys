@@ -3,7 +3,8 @@
     "services": "Serviços",
     "cases": "Cases",
     "about": "Sobre",
-    "cta": "Agendar conversa"
+    "cta": "Agendar conversa",
+    "products": "Produtos"
   },
   "hero": {
     "titleBefore": "Transformamos processos complexos em operações",
@@ -92,17 +93,29 @@
       {
         "title": "Consultoria",
         "body": "Diagnóstico, roadmap e arquitetura. Apontamos onde a automação e a IA geram mais valor no seu contexto.",
-        "bullets": ["Avaliação de processos", "Roadmap de automação", "Arquitetura de soluções"]
+        "bullets": [
+          "Avaliação de processos",
+          "Roadmap de automação",
+          "Arquitetura de soluções"
+        ]
       },
       {
         "title": "Projetos Personalizados",
         "body": "Soluções construídas do zero ou sobre plataformas líderes, com entrega ponta a ponta e suporte contínuo.",
-        "bullets": ["Desenvolvimento sob medida", "Integração com sistemas legados", "Sustentação e evolução"]
+        "bullets": [
+          "Desenvolvimento sob medida",
+          "Integração com sistemas legados",
+          "Sustentação e evolução"
+        ]
       },
       {
         "title": "Squad as a Service",
         "body": "Times multidisciplinares dedicados ao seu produto, com ritmo ágil e responsabilidade por resultado.",
-        "bullets": ["Engenharia full-stack", "Especialistas em IA e dados", "Gestão e PO embarcados"]
+        "bullets": [
+          "Engenharia full-stack",
+          "Especialistas em IA e dados",
+          "Gestão e PO embarcados"
+        ]
       }
     ]
   },
@@ -148,5 +161,131 @@
     "linksHeading": "Navegação",
     "contactHeading": "Contato",
     "copyright": "© 2026 SSYS. Todos os direitos reservados."
+  },
+  "casesPage": {
+    "metaTitle": "Cases — SSYS",
+    "label": "Cases",
+    "title": "O que já está rodando em clientes",
+    "intro": "Três operações reais, descritas sem o nome do cliente. Os resultados abaixo são os que podemos afirmar hoje.",
+    "problemLabel": "O problema",
+    "deliveredLabel": "O que entregamos",
+    "resultLabel": "Resultado",
+    "items": [
+      {
+        "sector": "Distribuidora que vende a grandes compradores industriais",
+        "title": "Operação de cotações em portal de compras",
+        "problem": "A empresa participa de cotações em um portal de compras com mais de uma conta. O robô antigo só baixava os eventos em planilha. Identificar produto e fornecedor e conferir histórico e preço era trabalho manual.",
+        "delivered": [
+          "Captura das contas em uma planilha única, sem evento duplicado",
+          "Identificação de produto e marca com IA",
+          "Perfis de acesso com trilha de auditoria",
+          "Senhas dos portais guardadas cifradas, e o preço de compra nunca é enviado ao modelo de IA"
+        ],
+        "result": [
+          "Em produção desde novembro de 2026",
+          "Base histórica com cerca de 35 mil linhas de cotação"
+        ]
+      },
+      {
+        "sector": "Construtora de Belo Horizonte",
+        "title": "Agente de compras para as obras",
+        "problem": "Os pedidos de material chegavam soltos por WhatsApp e e-mail. A compradora montava a cotação, cobrava os fornecedores e comparava os preços à mão.",
+        "delivered": [
+          "Assistente que recebe o pedido pelo WhatsApp em texto, áudio ou foto, confere o que falta e registra",
+          "Tela da compradora para enviar a cotação, cobrar e decidir",
+          "Leitura automática das respostas dos fornecedores, inclusive em PDF",
+          "Mapa de cotação com conferência de preço contra o histórico"
+        ],
+        "result": [
+          "Em uso desde setembro de 2026, com mais de 50 pedidos registrados em 4 obras",
+          "Primeiro ciclo completo sem digitação em novembro: 3 fornecedores responderam e o comparativo saiu sozinho",
+          "Resposta de fornecedor lida em cerca de 1 minuto",
+          "A conferência pegou um erro real: um cabo cotado a R$ 219,90 que entraria como R$ 21.990,00"
+        ],
+        "linkLabel": "Conhecer a Valéria, a versão deste agente para construtoras",
+        "href": "/valeria"
+      },
+      {
+        "sector": "Construtora, empreendimento residencial",
+        "title": "Personalização de apartamentos",
+        "problem": "A personalização dos apartamentos era controlada em planilha. Documentos diferentes davam respostas diferentes para o mesmo acabamento, e o preço era calculado à mão.",
+        "delivered": [
+          "Aplicativo web com catálogo e pacotes de estilo tirados da planilha oficial",
+          "Regra de preço embutida: o cliente vê só o valor cobrado",
+          "Convite ao comprador por e-mail",
+          "Domínio próprio e banco de dados dedicado"
+        ],
+        "result": [
+          "Em produção desde novembro de 2026"
+        ]
+      }
+    ],
+    "note": "Os nomes dos clientes ficam fora desta página enquanto não houver autorização por escrito. Em uma conversa, mostramos cada sistema funcionando.",
+    "ctaTitle": "Quer ver um desses funcionando?",
+    "ctaWhats": "Chamar no WhatsApp",
+    "ctaProducts": "Ver os produtos"
+  },
+  "productsPage": {
+    "metaTitle": "Produtos — SSYS",
+    "label": "Produtos",
+    "title": "Produtos com chassi pronto, ajustados à sua operação",
+    "intro": "A base de cada produto já existe e já rodou em operação real, em piloto ou em demonstração. O que muda de um cliente para outro é feito sob medida: campos, regras, integrações e a marca. Por isso a entrega é mais rápida do que começar do zero.",
+    "items": [
+      {
+        "name": "Agente de compras",
+        "stage": "Em uso em construtora",
+        "body": "Recebe pedidos de material pelo WhatsApp, envia a cotação aos fornecedores, lê as respostas e monta o comparativo com conferência de preço.",
+        "linkLabel": "Conhecer a Valéria",
+        "href": "/valeria"
+      },
+      {
+        "name": "Operação de cotações em portal de compras",
+        "stage": "Em produção em distribuidora",
+        "body": "Captura os eventos de cotação de portais de compras, identifica produto e marca com IA e organiza tudo em uma base única, com perfis de acesso e auditoria."
+      },
+      {
+        "name": "Personalização de unidades",
+        "stage": "Em produção em construtora",
+        "body": "Aplicativo web em que o comprador escolhe acabamentos e pacotes de estilo, com a regra de preço da construtora embutida."
+      },
+      {
+        "name": "Busca de fichas técnicas",
+        "stage": "Demonstrado em acervo real de confecção",
+        "body": "Encontra, em um acervo de milhares de fichas, os modelos mais parecidos com o pedido novo, para reaproveitar em vez de criar de novo."
+      },
+      {
+        "name": "App de condomínio e portaria",
+        "stage": "Pronto para demonstração",
+        "body": "App instalável com a marca do condomínio: encomendas, reservas, chamados, vistoria e mudanças. A portaria autoriza visitantes e controla veículos com leitura de placa e documento."
+      },
+      {
+        "name": "Gestão de pátio de veículos",
+        "stage": "Piloto em loja de repasse",
+        "body": "Operada pelo WhatsApp: cadastra o carro pela foto do documento, consulta a tabela FIPE e gera os contratos em PDF."
+      },
+      {
+        "name": "Agente de atendimento por WhatsApp",
+        "stage": "Em uso em empresa de serviços",
+        "body": "Atende os clientes pelo WhatsApp, responde às dúvidas mais comuns e passa a conversa para a equipe quando é preciso."
+      }
+    ],
+    "howTitle": "Como funciona",
+    "how": [
+      {
+        "title": "Conversa de diagnóstico",
+        "body": "Entendemos a operação e mostramos o produto funcionando."
+      },
+      {
+        "title": "Ajuste do chassi",
+        "body": "Adaptamos campos, regras, integrações e marca ao que a sua empresa precisa."
+      },
+      {
+        "title": "Entrada em uso",
+        "body": "O produto entra em operação com acompanhamento, suporte e ajustes mensais."
+      }
+    ],
+    "ctaTitle": "Tem uma operação parecida com alguma dessas?",
+    "ctaWhats": "Chamar no WhatsApp",
+    "ctaCases": "Ver os cases"
   }
 }

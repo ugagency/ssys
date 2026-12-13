@@ -20,6 +20,7 @@ export function Navbar() {
   const altLocale = locale === 'pt' ? 'en' : 'pt';
   const altHref = altLocale === 'pt' ? '/' : `/${altLocale}`;
   const homeHref = locale === 'pt' ? '/' : `/${locale}`;
+  const prefix = locale === 'pt' ? '' : `/${locale}`;
 
   return (
     <header
@@ -36,17 +37,22 @@ export function Navbar() {
 
         <ul className="hidden md:flex items-center gap-8 text-sm text-white/80">
           <li>
-            <a className="hover:text-teal transition" href="#solucao">
+            <a className="hover:text-teal transition" href={`${homeHref}#solucao`}>
               {t('services')}
             </a>
           </li>
           <li>
-            <a className="hover:text-teal transition" href="#cases">
+            <a className="hover:text-teal transition" href={`${prefix}/produtos`}>
+              {t('products')}
+            </a>
+          </li>
+          <li>
+            <a className="hover:text-teal transition" href={`${prefix}/cases`}>
               {t('cases')}
             </a>
           </li>
           <li>
-            <a className="hover:text-teal transition" href="#sobre">
+            <a className="hover:text-teal transition" href={`${homeHref}#sobre`}>
               {t('about')}
             </a>
           </li>
@@ -70,7 +76,7 @@ export function Navbar() {
               EN
             </a>
           </div>
-          <Button href="#contato" variant="primary" className="!py-2 !px-4 text-sm">
+          <Button href={`${homeHref}#contato`} variant="primary" className="!py-2 !px-4 text-sm">
             {t('cta')} →
           </Button>
         </div>

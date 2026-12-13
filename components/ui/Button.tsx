@@ -31,7 +31,7 @@ export function Button({
   const classes = `${base} ${variants[variant]} ${className}`;
 
   if (href) {
-    if (href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('http')) {
+    if (href.includes('#') || href.startsWith('mailto:') || href.startsWith('http')) {
       return (
         <a href={href} className={classes} {...(rest as ComponentPropsWithoutRef<'a'>)}>
           {children}

@@ -3,7 +3,8 @@
     "services": "Services",
     "cases": "Cases",
     "about": "About",
-    "cta": "Book a call"
+    "cta": "Book a call",
+    "products": "Products"
   },
   "hero": {
     "titleBefore": "We turn complex processes into",
@@ -92,17 +93,29 @@
       {
         "title": "Consulting",
         "body": "Diagnostic, roadmap and architecture. We pinpoint where automation and AI create the most value in your context.",
-        "bullets": ["Process assessment", "Automation roadmap", "Solution architecture"]
+        "bullets": [
+          "Process assessment",
+          "Automation roadmap",
+          "Solution architecture"
+        ]
       },
       {
         "title": "Custom Projects",
         "body": "Solutions built from scratch or on leading platforms, with end-to-end delivery and ongoing support.",
-        "bullets": ["Tailored development", "Legacy system integration", "Sustainment and evolution"]
+        "bullets": [
+          "Tailored development",
+          "Legacy system integration",
+          "Sustainment and evolution"
+        ]
       },
       {
         "title": "Squad as a Service",
         "body": "Cross-functional teams dedicated to your product, working in agile cadence with ownership of outcomes.",
-        "bullets": ["Full-stack engineering", "AI and data specialists", "Embedded management and PO"]
+        "bullets": [
+          "Full-stack engineering",
+          "AI and data specialists",
+          "Embedded management and PO"
+        ]
       }
     ]
   },
@@ -148,5 +161,131 @@
     "linksHeading": "Navigation",
     "contactHeading": "Contact",
     "copyright": "© 2026 SSYS. All rights reserved."
+  },
+  "casesPage": {
+    "metaTitle": "Cases — SSYS",
+    "label": "Cases",
+    "title": "What is already running at clients",
+    "intro": "Three real operations, described without the client's name. The results below are the ones we can state today.",
+    "problemLabel": "The problem",
+    "deliveredLabel": "What we delivered",
+    "resultLabel": "Result",
+    "items": [
+      {
+        "sector": "Distributor selling to large industrial buyers",
+        "title": "Quotation operations on a procurement portal",
+        "problem": "The company takes part in quotations on a procurement portal with more than one account. The old bot only downloaded events to a spreadsheet. Identifying product and supplier and checking history and price was manual work.",
+        "delivered": [
+          "All accounts captured into a single sheet, with no duplicated event",
+          "Product and brand identified with AI",
+          "Access profiles with an audit trail",
+          "Portal passwords stored encrypted, and the purchase price is never sent to the AI model"
+        ],
+        "result": [
+          "In production since November 2026",
+          "Historical base of about 35 thousand quotation lines"
+        ]
+      },
+      {
+        "sector": "Construction company in Belo Horizonte, Brazil",
+        "title": "Purchasing agent for job sites",
+        "problem": "Material requests arrived scattered over WhatsApp and e-mail. The buyer built the quotation, chased suppliers and compared prices by hand.",
+        "delivered": [
+          "Assistant that receives the request on WhatsApp as text, audio or photo, checks what is missing and logs it",
+          "Buyer screen to send the quotation, follow up and decide",
+          "Automatic reading of supplier replies, including PDF",
+          "Quotation map with price check against history"
+        ],
+        "result": [
+          "In use since September 2026, with more than 50 requests logged across 4 job sites",
+          "First full cycle with no typing in November: 3 suppliers replied and the comparison came out on its own",
+          "Supplier reply read in about 1 minute",
+          "The check caught a real error: a cable quoted at R$ 219.90 that would have been entered as R$ 21,990.00"
+        ],
+        "linkLabel": "Meet Valéria, this agent's version for construction companies",
+        "href": "/valeria"
+      },
+      {
+        "sector": "Construction company, residential development",
+        "title": "Apartment customization",
+        "problem": "Apartment customization was tracked in a spreadsheet. Different documents gave different answers for the same finish, and the price was calculated by hand.",
+        "delivered": [
+          "Web app with catalog and style packages taken from the official spreadsheet",
+          "Built-in pricing rule: the buyer sees only the amount charged",
+          "Buyer invitation by e-mail",
+          "Own domain and dedicated database"
+        ],
+        "result": [
+          "In production since November 2026"
+        ]
+      }
+    ],
+    "note": "Client names stay off this page until we have written authorization. In a conversation, we show each system running.",
+    "ctaTitle": "Want to see one of these running?",
+    "ctaWhats": "Message us on WhatsApp",
+    "ctaProducts": "See the products"
+  },
+  "productsPage": {
+    "metaTitle": "Products — SSYS",
+    "label": "Products",
+    "title": "Products with a ready chassis, fitted to your operation",
+    "intro": "The base of each product already exists and has already run in a real operation, a pilot or a demonstration. What changes from one client to the next is tailored: fields, rules, integrations and brand. That is why delivery is faster than starting from scratch.",
+    "items": [
+      {
+        "name": "Purchasing agent",
+        "stage": "In use at a construction company",
+        "body": "Receives material requests on WhatsApp, sends the quotation to suppliers, reads the replies and builds the comparison with a price check.",
+        "linkLabel": "Meet Valéria",
+        "href": "/valeria"
+      },
+      {
+        "name": "Quotation operations on a procurement portal",
+        "stage": "In production at a distributor",
+        "body": "Captures quotation events from procurement portals, identifies product and brand with AI and organizes everything in a single base, with access profiles and audit."
+      },
+      {
+        "name": "Unit customization",
+        "stage": "In production at a construction company",
+        "body": "Web app where the buyer chooses finishes and style packages, with the builder's pricing rule built in."
+      },
+      {
+        "name": "Tech pack search",
+        "stage": "Demonstrated on a real apparel archive",
+        "body": "Finds, in an archive of thousands of tech packs, the models closest to the new order, so they are reused instead of created again."
+      },
+      {
+        "name": "Condominium app and gatehouse",
+        "stage": "Ready for demonstration",
+        "body": "Installable app with the condominium's brand: parcels, bookings, tickets, inspection and move-ins. The gatehouse authorizes visitors and controls vehicles by reading plates and documents."
+      },
+      {
+        "name": "Vehicle yard management",
+        "stage": "Pilot at a vehicle resale shop",
+        "body": "Run over WhatsApp: registers the car from a photo of its document, looks up the FIPE price table and generates the contracts as PDF."
+      },
+      {
+        "name": "WhatsApp customer service agent",
+        "stage": "In use at a services company",
+        "body": "Serves customers on WhatsApp, answers the most common questions and hands the conversation to the team when needed."
+      }
+    ],
+    "howTitle": "How it works",
+    "how": [
+      {
+        "title": "Diagnostic conversation",
+        "body": "We understand the operation and show the product running."
+      },
+      {
+        "title": "Fitting the chassis",
+        "body": "We adapt fields, rules, integrations and brand to what your company needs."
+      },
+      {
+        "title": "Going live",
+        "body": "The product goes into operation with monthly follow-up, support and adjustments."
+      }
+    ],
+    "ctaTitle": "Is your operation similar to one of these?",
+    "ctaWhats": "Message us on WhatsApp",
+    "ctaCases": "See the cases"
   }
 }
