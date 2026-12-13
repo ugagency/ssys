@@ -8,7 +8,7 @@
   "hero": {
     "titleBefore": "We turn complex processes into",
     "titleAccent": "automatic",
-    "subtitle": "Automation, AI and data tailored for companies that need to scale without leaning on spreadsheets and rework.",
+    "subtitle": "AI agents, automation and data tailored for companies that need to scale without leaning on spreadsheets and rework. From B2B to B2A, business to agent.",
     "ctaPrimary": "Book a call",
     "ctaSecondary": "See our cases"
   },
@@ -72,6 +72,20 @@
       }
     ]
   },
+  "agents": {
+    "label": "AI agents",
+    "headline": "Agents that take over routines in your operation",
+    "intro": "Each agent owns a routine end to end, talks to people and systems, and flags what needs attention. It is our path from B2B to B2A, business to agent.",
+    "items": [
+      {
+        "name": "Valéria",
+        "role": "Purchasing agent for construction companies",
+        "body": "Tracks supplier quotations and purchase requisitions from the job sites, and flags stalled orders and items that need attention before they become a problem on site.",
+        "cta": "Meet Valéria",
+        "href": "/valeria"
+      }
+    ]
+  },
   "portfolio": {
     "label": "How we can work together",
     "cards": [
@@ -127,12 +141,12 @@
   "contact": {
     "title": "Let's talk",
     "address": "Belo Horizonte, MG — Brazil",
-    "email": "contato@ssys.com.br"
+    "email": "eduardo@ssys.ia.br"
   },
   "footer": {
-    "tagline": "Automation, AI and data, tailored.",
+    "tagline": "AI agents, automation and data, tailored. B2B and B2A, without leaning on spreadsheets and rework.",
     "linksHeading": "Navigation",
     "contactHeading": "Contact",
-    "copyright": "© 2025 SSYS. All rights reserved."
+    "copyright": "© 2026 SSYS. All rights reserved."
   }
 }

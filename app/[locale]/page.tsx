@@ -5,6 +5,7 @@ import { Hero } from '@/components/sections/Hero';
 import { LogoMarquee } from '@/components/sections/LogoMarquee';
 import { ProblemSection } from '@/components/sections/ProblemSection';
 import { SolutionSection } from '@/components/sections/SolutionSection';
+import { AgentsSection } from '@/components/sections/AgentsSection';
 import { PortfolioSection } from '@/components/sections/PortfolioSection';
 import { CaseSection } from '@/components/sections/CaseSection';
 import { TechStackSection } from '@/components/sections/TechStackSection';
@@ -21,6 +22,7 @@ export default function HomePage({ params: { locale } }: { params: { locale: str
         <LogoMarquee />
         <ProblemSection />
         <SolutionSection />
+        <AgentsSection />
         <PortfolioSection />
         <CaseSection />
         <TechStackSection />

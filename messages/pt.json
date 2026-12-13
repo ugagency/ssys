@@ -8,7 +8,7 @@
   "hero": {
     "titleBefore": "Transformamos processos complexos em operações",
     "titleAccent": "automáticas",
-    "subtitle": "Automação, IA e dados sob medida para empresas que precisam crescer sem depender de planilha e retrabalho.",
+    "subtitle": "Agentes de IA, automação e dados sob medida para empresas que precisam crescer sem depender de planilha e retrabalho. Do B2B ao B2A, business to agent.",
     "ctaPrimary": "Agendar uma conversa",
     "ctaSecondary": "Ver cases"
   },
@@ -72,6 +72,20 @@
       }
     ]
   },
+  "agents": {
+    "label": "Agentes de IA",
+    "headline": "Agentes que assumem rotinas da sua operação",
+    "intro": "Cada agente cuida de uma rotina de ponta a ponta, conversa com pessoas e sistemas e avisa quando algo precisa de atenção. É o nosso caminho do B2B ao B2A, business to agent.",
+    "items": [
+      {
+        "name": "Valéria",
+        "role": "Agente de compras para construtoras",
+        "body": "Acompanha as cotações com fornecedores e as requisições de compra das obras, e sinaliza pedido parado e item que precisa de atenção antes de virar problema na obra.",
+        "cta": "Conhecer a Valéria",
+        "href": "/valeria"
+      }
+    ]
+  },
   "portfolio": {
     "label": "Como podemos trabalhar juntos",
     "cards": [
@@ -127,12 +141,12 @@
   "contact": {
     "title": "Vamos conversar",
     "address": "Belo Horizonte, MG — Brasil",
-    "email": "contato@ssys.com.br"
+    "email": "eduardo@ssys.ia.br"
   },
   "footer": {
-    "tagline": "Automação, IA e dados sob medida.",
+    "tagline": "Agentes de IA, automação e dados sob medida. B2B e B2A, sem depender de planilha e retrabalho.",
     "linksHeading": "Navegação",
     "contactHeading": "Contato",
-    "copyright": "© 2025 SSYS. Todos os direitos reservados."
+    "copyright": "© 2026 SSYS. Todos os direitos reservados."
   }
 }
