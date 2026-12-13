@@ -197,7 +197,7 @@
           "Quotation map with price check against history"
         ],
         "result": [
-          "In use since September 2026, with more than 50 requests logged",
+          "In use since September 2026, with dozens of requests logged",
           "First full cycle with no typing in November: 3 suppliers replied and the comparison came out on its own",
           "Supplier reply read in about 1 minute",
           "The check caught a real error: a cable quoted at R$ 219.90 that would have been entered as R$ 21,990.00"
