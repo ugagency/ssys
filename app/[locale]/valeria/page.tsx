@@ -4,6 +4,9 @@ import { useState, type FormEvent } from 'react';
 
 const DESTINO = 'eduardo@ssys.ia.br';
 const ENDPOINT = `https://formsubmit.co/ajax/${DESTINO}`;
+const WHATSAPP =
+  'https://wa.me/5531992650324?text=' +
+  encodeURIComponent('Oi, quero conhecer a Valéria, agente de compras da SSYS.');
 
 type Estado = 'parado' | 'enviando' | 'enviado' | 'erro';
 
@@ -141,6 +144,18 @@ export default function ValeriaPage() {
           )}
         </form>
       )}
+
+      <div className="mt-8 border-t border-white/15 pt-8">
+        <p className="text-base opacity-80">Prefere falar direto com a gente?</p>
+        <a
+          href={WHATSAPP}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-flex w-full items-center justify-center rounded-full border border-white/40 px-6 py-4 font-semibold transition hover:border-white"
+        >
+          Chamar no WhatsApp
+        </a>
+      </div>
     </main>
   );
 }
