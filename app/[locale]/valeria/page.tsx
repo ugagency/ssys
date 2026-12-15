@@ -78,6 +78,18 @@ export default function ValeriaPage() {
         cotação e cada requisição de compra, e sinalizo pedido parado e item
         que precisa de atenção, antes de virar problema na obra.
       </p>
+      <div className="mt-10 overflow-hidden rounded-2xl border border-white/15 bg-black">
+        <video
+          className="block aspect-video w-full"
+          controls
+          preload="metadata"
+          playsInline
+          poster="/valeria-video-capa.jpg"
+          aria-label="Vídeo de apresentação da Valéria, agente de compras da SSYS"
+        >
+          <source src="/valeria-video.mp4" type="video/mp4" />
+        </video>
+      </div>
       <ul className="mt-8 space-y-3 text-lg opacity-90">
         <li>Acompanho as cotações com fornecedores, do pedido à resposta.</li>
         <li>Organizo as requisições de compra das obras.</li>
