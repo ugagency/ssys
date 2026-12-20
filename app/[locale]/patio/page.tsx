@@ -44,7 +44,7 @@ const PERGUNTAS = [
   },
   {
     p: 'Os documentos servem para a minha loja?',
-    r: 'Os modelos são adaptados aos documentos que a sua loja já usa e passam pela revisão do seu advogado antes de valer em venda real. Na demonstração, usamos modelos genéricos de uma loja fictícia.',
+    r: 'Os modelos são adaptados aos documentos que a sua loja já usa e passam pela revisão do seu advogado antes de valer em venda real. Na apresentação, usamos modelos genéricos de uma loja fictícia.',
   },
   {
     p: 'O Pátio registra no RENAVE?',
@@ -56,7 +56,7 @@ const PERGUNTAS = [
   },
   {
     p: 'Em que estágio o produto está?',
-    r: 'A base do produto está pronta e a demonstração roda com dados fictícios. Estamos abrindo para as primeiras lojas, com implantação acompanhada de perto pela nossa equipe.',
+    r: 'A base do produto está pronta e a apresentação roda com dados fictícios. Estamos abrindo para as primeiras lojas, com implantação acompanhada de perto pela nossa equipe.',
   },
 ];
 
@@ -275,7 +275,7 @@ export default function PatioPage() {
               aria-hidden="true"
             />
             <div className="flex flex-col gap-3 sm:flex-row">
-              {['Conversa de 15 minutos', 'Demonstração por e-mail'].map((o) => (
+              {['Conversa de 15 minutos', 'Apresentação por e-mail'].map((o) => (
                 <button
                   key={o}
                   type="button"
